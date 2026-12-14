@@ -26,13 +26,14 @@ Jogo de linha de comando no qual o programa sorteia um número e a pessoa jogado
 
 1. Instale o Python 3.
 2. Clone este repositório.
-3. Execute o arquivo Python do jogo:
+3. No terminal, acesse a pasta do projeto.
+4. Execute:
 
 ```bash
-python nome-do-arquivo.py
+python jogo_adivinhacao.py
 ```
 
-Substitua `nome-do-arquivo.py` pelo nome do script presente no repositório.
+Siga as instruções exibidas no terminal para informar seus palpites.
 
 ## 📌 Objetivo
 
